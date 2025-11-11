@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  background: linear-gradient(135deg, #e3f2fd, #90caf9);
+}
+
+/* Header */
+.header {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 20px 0;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 35px;
+  height: 35px;
+}
+
+.logo h2 {
+  color: #0d47a1;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* Container */
+.container {
+  margin-top: 40px;
+  width: 400px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  padding: 40px 30px;
+}
+
+.form-box {
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  margin-bottom: 30px;
+  color: #0d47a1;
+}
+
+/* Input fields (line style) */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  text-align: left;
+}
+
+.input-field input {
+  width: 100%;
+  padding: 8px 5px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+  transition: 0.3s;
+  font-size: 15px;
+}
+
+.input-field input:focus {
+  border-color: #1976d2;
+}
+
+p {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+p a {
+  color: #1976d2;
+  text-decoration: none;
+}
+
+.btn-field {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+button {
+  width: 48%;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #bbdefb;
+  color: #0d47a1;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+button.active,
+button:hover {
+  background: #1976d2;
+  color: white;
+}
+
+/* Logo styling for SN */
+.logo-icon {
+  width: 40px;
+  height: 40px;
+  background-color: #1976d2;
+  color: white;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 1px;
+}
+
+/* Footer styling */
+.footer {
+  margin-top: auto;
+  text-align: center;
+  padding: 25px 0;
+  color: #0d47a1;
+  font-size: 14px;
+  background: rgba(255, 255, 255, 0.7);
+  width: 100%;
+  border-top: 1px solid rgba(0,0,0,0.05);
+}
+
+.footer a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
